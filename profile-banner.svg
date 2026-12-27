@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Anant Rajvanshi — Data Science, Software Development and AI/ML</title>
+  <desc id="desc">A dark navy developer profile banner with cyan and violet geometric accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset=".55" stop-color="#0a1830"/>
+      <stop offset="1" stop-color="#11132b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".55" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#83b7e8" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="330" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="26" fill="url(#grid)"/>
+  <ellipse cx="980" cy="140" rx="360" ry="230" fill="url(#glow)"/>
+  <path d="M850 -30L1120 -30L1240 120L1060 310L870 270L1010 125Z" fill="none" stroke="url(#accent)" stroke-opacity=".46" stroke-width="2"/>
+  <path d="M930 -30L1200 100L1200 260L1010 320L890 210L1040 85Z" fill="none" stroke="#38bdf8" stroke-opacity=".22" stroke-width="1.5"/>
+  <circle cx="1005" cy="132" r="88" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-dasharray="5 9" opacity=".8"/>
+  <circle cx="1005" cy="132" r="58" fill="#0d1c31" stroke="#38bdf8" stroke-opacity=".65"/>
+  <text x="1005" y="149" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#eaf6ff">AR</text>
+  <circle cx="1145" cy="65" r="5" fill="#38bdf8"/>
+  <circle cx="875" cy="255" r="4" fill="#8b5cf6"/>
+  <rect x="64" y="54" width="8" height="220" rx="4" fill="url(#accent)"/>
+  <text x="100" y="94" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4">DEVELOPER PROFILE / 2026</text>
+  <text x="96" y="166" fill="#f8fbff" font-family="Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">ANANT RAJVANSHI</text>
+  <text x="100" y="211" fill="#cbd9ea" font-family="Arial, sans-serif" font-size="23" font-weight="500">Data Science  ·  Software Development  ·  AI/ML</text>
+  <text x="100" y="259" fill="#8ea5bf" font-family="Arial, sans-serif" font-size="16">B.Tech CSE (Data Science)  |  Galgotias University  |  Class of 2027</text>
+  <rect x="100" y="282" width="260" height="3" rx="2" fill="url(#accent)"/>
+</svg>
